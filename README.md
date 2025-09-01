@@ -118,7 +118,7 @@ A comprehensive collection of evaluation tools and benchmarks for Large Language
 
 | Tool | Link | Description |
 |------|------|-------------|
-| **RealWorldQA** | [Link](https://x.ai/blog/grok-1.5v) | Real-world visual question answering benchmark using authentic images and practical questions |
+| **RealWorldQA** | [Link](https://huggingface.co/datasets/xai-org/RealworldQA) | Real-world visual question answering benchmark using authentic images and practical questions |
 | **MME-RealWorld** | [Link](https://arxiv.org/abs/2408.13257) | Real-world multimodal evaluation benchmark testing high-resolution scenarios difficult for humans |
 | **WildVision** | [Link](https://arxiv.org/abs/2406.11069) | Human preference evaluation benchmark for vision-language models using wild, unfiltered images |
 | **R-Bench** | [Link](https://arxiv.org/abs/2410.05474) | Robustness benchmark testing multimodal model performance on corrupted and challenging real-world data |
